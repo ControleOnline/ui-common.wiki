@@ -54,6 +54,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | Página | O que documenta |
 | --- | --- |
 | [Device Detail — sync do alias na UI](Device-Detail-Alias-UI-Sync) | Após salvar o nome do device em `/device-detail`, header e stores (`device` / `device_config`) ficam coerentes sem refresh; `buildDeviceAliasStoreUpdates` + `skipAliasSyncFromStoreRef` (app-community#382) |
+| [Device Detail — exclusão de device](Device-Detail-Exclusao) | Botão lixeira no header do device-detail (Manager): confirmação web/nativo, DELETE via `deviceActions.remove`, retorno à listagem (app-community#383) |
 
 ## README migrado do repositorio
 

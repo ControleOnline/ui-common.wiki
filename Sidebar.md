@@ -3,5 +3,6 @@
 * [Wiki complementar](https://github.com/ControleOnline/api-community/wiki)
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
-* [README](README)
 * [Device Detail — alias UI sync](Device-Detail-Alias-UI-Sync)
+* [Device Detail — exclusão](Device-Detail-Exclusao)
+* [README](README)
