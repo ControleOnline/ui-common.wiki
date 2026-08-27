@@ -4,3 +4,4 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
+* [Device Detail — alias UI sync](Device-Detail-Alias-UI-Sync)

@@ -49,6 +49,12 @@ Home base da wiki tecnica do submodulo `ui-common`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
+## Documentação técnica (categoria)
+
+| Página | O que documenta |
+| --- | --- |
+| [Device Detail — sync do alias na UI](Device-Detail-Alias-UI-Sync) | Após salvar o nome do device em `/device-detail`, header e stores (`device` / `device_config`) ficam coerentes sem refresh; `buildDeviceAliasStoreUpdates` + `skipAliasSyncFromStoreRef` (app-community#382) |
+
 ## README migrado do repositorio
 
 - [README](README)
