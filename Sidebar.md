@@ -6,3 +6,4 @@
 * [Device Detail — alias UI sync](Device-Detail-Alias-UI-Sync)
 * [Device Detail — exclusão](Device-Detail-Exclusao)
 * [README](README)
+* [Voz da IA](Voz-da-IA)
